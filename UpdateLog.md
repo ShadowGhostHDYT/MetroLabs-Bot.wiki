@@ -1,3 +1,3 @@
 Commands;
 
-'BotInfo' [+]
+`BotInfo` [+]
